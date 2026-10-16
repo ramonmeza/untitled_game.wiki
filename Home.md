@@ -1,1 +1,1 @@
-Welcome to the untitled_game wiki!
+There's some stuff here. Feel free to add more stuff. Anything from documentation, to ideas, to recommendations; just keep it _kinda_ related to the game.

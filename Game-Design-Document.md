@@ -1,6 +1,4 @@
-#### Notice
-_Nothing is set in stone. Modify this as you see fit, when you deem fit._
-
+_Notice: Nothing is set in stone. Modify this as you see fit, when you deem fit._
 
 # Game Idea
 

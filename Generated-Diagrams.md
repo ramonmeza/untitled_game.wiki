@@ -180,9 +180,15 @@ classDiagram
   }
   class systems {
   }
+  class gameplay_system {
+  }
   class gameplay_systems {
   }
+  class rendering_system {
+  }
   class rendering_systems {
+  }
+  class sprite_rendering_system {
   }
   class tick_context {
   }
@@ -222,8 +228,9 @@ classDiagram
   handler --> states
   source --> states
   states --> enums
-  systems --> gameplay_systems
-  systems --> rendering_systems
+  systems --> gameplay_system
+  systems --> rendering_system
+  rendering_systems --> sprite_rendering_system
   tick_context --> input
   runner --> world
 ```

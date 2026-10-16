@@ -1,4 +1,4 @@
-There's some stuff here. Feel free to add more stuff. Anything from documentation, to ideas, to recommendations; just keep it _kinda_ related to the game.
+There's some stuff here. Feel free to add more stuff. Anything from documentation, to ideas, to recommendations; just keep it *kinda* related to the game.
 
 When you have an idea, create an issue. Take pride in your idea and describe it so that others can understand it. Assign labels to your issues.
 

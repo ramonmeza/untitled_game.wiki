@@ -121,11 +121,12 @@ classDiagram
   }
   class World {
     STARTING_ENTITY_ID : int
+    add_component_to_entity(entity_id: EntityId, component: Component) None
     create_entity() EntityId
     destroy_entity(entity_id: EntityId) None
     get_all_entities() list[EntityId]
-    get_component(entity_id: EntityId, comp_type: T) T | None
-    query() list[EntityId]
+    get_component_by_type(entity_id: EntityId, component_cls: type[T]) T | None
+    query_by_component_types() list[EntityId]
   }
   class WorldRunner {
     rendering_systems : list[RenderingSystem]
